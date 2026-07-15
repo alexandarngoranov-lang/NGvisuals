@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NG Visuals crée des sites web modernes, rapides et orientés conversion.">
+<meta name="theme-color" content="#080b0a">
+<title>NG Visuals — Web Design & Development</title>
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+
+<header class="site-header">
+  <a href="#home" class="brand"><img src="assets/logo.png" alt="NG Visuals"></a>
+  <nav id="nav">
+    <a href="#home" data-i18n="home">Accueil</a>
+    <a href="#services" data-i18n="services">Services</a>
+    <a href="#portfolio" data-i18n="portfolio">Portfolio</a>
+    <a href="#process" data-i18n="process">Processus</a>
+    <a href="#reviews" data-i18n="reviews">Avis</a>
+    <a href="#contact" data-i18n="contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <a class="phone" href="tel:+32468193517">☎ +32 468 19 35 17</a>
+    <div class="lang-switch" id="langSwitch">
+      <span class="slider"></span>
+      <button data-lang="fr" class="active">FR</button>
+      <button data-lang="en">EN</button>
+    </div>
+    <a href="#quote" class="primary small" data-i18n="quote">Devis gratuit</a>
+    <button class="menu" id="menu">☰</button>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-shade"></div>
+  <div class="hero-copy reveal">
+    <span class="eyebrow" data-i18n="heroEyebrow">Studio de création web · Belgique</span>
+    <h1><span data-i18n="hero1">Sites web modernes.</span><br><em data-i18n="hero2">Résultats concrets.</em></h1>
+    <p data-i18n="heroText">Nous créons des sites web performants, rapides et adaptés à votre activité pour attirer plus de clients et développer votre entreprise.</p>
+    <div class="hero-buttons">
+      <a href="#quote" class="primary" data-i18n="freeQuote">Devis gratuit →</a>
+      <a href="#portfolio" class="secondary" data-i18n="seeWork">Voir nos réalisations ◉</a>
+    </div>
+    <div class="metrics">
+      <div><span>♢</span><strong>100%</strong><small data-i18n="m1">Satisfaction</small></div>
+      <div><span>ϟ</span><strong>1–2 jours</strong><small data-i18n="m2">Livraison</small></div>
+      <div><span>↗</span><strong>+150</strong><small data-i18n="m3">Projets réalisés</small></div>
+    </div>
+    <div class="trusted"><span data-i18n="trusted">Ils nous font confiance</span><div>Luxury Events</div><div>Brussels Barbers</div><div>Le Jardin</div><div>CIB Garage</div><div>Fitness Studio</div></div>
+  </div>
+</section>
+
+<section id="services" class="section services-section">
+  <div class="section-heading reveal">
+    <div><span class="eyebrow" data-i18n="services">Services</span><h2 data-i18n="servicesTitle">Tout ce dont votre entreprise a besoin pour être crédible en ligne.</h2></div>
+    <p data-i18n="servicesSub">Structure claire, positionnement solide et identité visuelle adaptée à votre secteur.</p>
+  </div>
+  <div class="service-grid">
+    <article class="reveal"><i>▣</i><h3 data-i18n="s1">Sites web sur mesure</h3><p data-i18n="s1p">Conçus autour de votre marque, vos services et vos objectifs.</p><a href="#quote">→</a></article>
+    <article class="reveal"><i>ϟ</i><h3 data-i18n="s2">Refonte de sites web</h3><p data-i18n="s2p">Un design plus moderne, une structure plus claire et plus de confiance.</p><a href="#quote">→</a></article>
+    <article class="reveal"><i>▤</i><h3 data-i18n="s3">Pages de vente</h3><p data-i18n="s3p">Des pages puissantes qui transforment les visiteurs en clients.</p><a href="#quote">→</a></article>
+    <article class="reveal"><i>⌘</i><h3 data-i18n="s4">Sites portfolio</h3><p data-i18n="s4p">Présentation élégante pour créateurs, artistes et professionnels.</p><a href="#quote">→</a></article>
+    <article class="reveal"><i>⌂</i><h3 data-i18n="s5">Sites pour entreprises locales</h3><p data-i18n="s5p">Restaurants, garages, salons, artisans et commerces indépendants.</p><a href="#quote">→</a></article>
+    <article class="reveal"><i>⌁</i><h3 data-i18n="s6">Design responsive & SEO</h3><p data-i18n="s6p">Sites rapides, optimisés pour Google et parfaits sur tous les appareils.</p><a href="#quote">→</a></article>
+  </div>
+</section>
+
+<section id="reviews" class="section reviews-section">
+  <div class="review-intro reveal"><span class="eyebrow" data-i18n="reviews">Avis clients</span><h2 data-i18n="reviewsTitle">Ils parlent de leur expérience.</h2><p data-i18n="reviewsSub">Des entrepreneurs satisfaits qui nous font confiance pour leur présence en ligne.</p></div>
+  <button class="arrow" id="prev">←</button>
+  <div class="review-window"><div class="review-track" id="track">
+    <article><div class="person"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=260&q=85"><div><strong>Julien D.</strong><span>Garage Auto</span></div></div><div class="stars">★★★★★</div><p>Un site moderne, rapide et professionnel. J’ai reçu beaucoup plus de demandes depuis la mise en ligne.</p></article>
+    <article><div class="person"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=260&q=85"><div><strong>Sophie L.</strong><span>Salon de beauté</span></div></div><div class="stars">★★★★★</div><p>Très à l’écoute, réactif et créatif. Le résultat dépasse mes attentes.</p></article>
+    <article><div class="person"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=260&q=85"><div><strong>Marc T.</strong><span>Restaurant</span></div></div><div class="stars">★★★★★</div><p>Un vrai changement pour mon restaurant. Le site est magnifique et les clients adorent.</p></article>
+    <article><div class="person"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=260&q=85"><div><strong>Emma V.</strong><span>Photographe</span></div></div><div class="stars">★★★★★</div><p>Une présentation claire et premium qui met enfin mon travail en valeur.</p></article>
+  </div></div>
+  <button class="arrow" id="next">→</button>
+</section>
+
+<section id="process" class="section process-section">
+  <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="processEyebrow">Notre processus</span><h2 data-i18n="processTitle">Un processus simple, clair et efficace.</h2></div><p data-i18n="processSub">Nous vous accompagnons de A à Z pour créer un site web qui reflète votre activité et atteint vos objectifs.</p></div>
+  <div class="timeline">
+    <article class="reveal"><b>01</b><i>▣</i><h3 data-i18n="p1">Découverte</h3><p data-i18n="p1p">On échange sur votre activité, vos objectifs et vos besoins.</p></article>
+    <article class="reveal"><b>02</b><i>◉</i><h3 data-i18n="p2">Stratégie</h3><p data-i18n="p2p">Nous définissons la meilleure approche pour votre projet.</p></article>
+    <article class="reveal"><b>03</b><i>✕</i><h3 data-i18n="p3">Design</h3><p data-i18n="p3p">Nous créons un design moderne et personnalisé.</p></article>
+    <article class="reveal"><b>04</b><i>⌘</i><h3 data-i18n="p4">Développement</h3><p data-i18n="p4p">Nous transformons le design en un site rapide et performant.</p></article>
+    <article class="reveal"><b>05</b><i>◒</i><h3 data-i18n="p5">Livraison</h3><p data-i18n="p5p">Votre site est mis en ligne, prêt à faire la différence.</p></article>
+  </div>
+</section>
+
+<section id="portfolio" class="section portfolio-section">
+  <div class="section-heading reveal"><div><span class="eyebrow" data-i18n="portfolio">Réalisations</span><h2 data-i18n="portfolioTitle">Découvrez quelques projets récents.</h2></div></div>
+  <div class="portfolio-grid">
+    <article class="reveal"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=85"><h3>Luxury Events</h3><span>Site vitrine</span></article>
+    <article class="reveal"><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=85"><h3>Le Jardin Fleuriste</h3><span>Site vitrine</span></article>
+    <article class="reveal"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85"><h3>Brussels Barbers</h3><span>Site vitrine</span></article>
+    <article class="reveal"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85"><h3>O’Douceur Pâtisserie</h3><span>Site vitrine</span></article>
+  </div>
+</section>
+
+<section class="section faq-section">
+  <div class="section-heading reveal"><div><span class="eyebrow">Everything you might be wondering</span><h2 data-i18n="faqTitle">Les réponses aux questions importantes.</h2></div></div>
+  <div class="faq">
+    <details><summary data-i18n="fq1">Combien coûte un site web ?</summary><p data-i18n="fa1">Le prix dépend du nombre de pages, des fonctionnalités et du niveau de personnalisation. Vous recevez toujours un devis clair avant de commencer.</p></details>
+    <details><summary data-i18n="fq2">Combien de temps faut-il ?</summary><p data-i18n="fa2">La plupart des sites standards sont livrés en 1 à 2 jours. Les projets plus complexes peuvent demander davantage de temps.</p></details>
+    <details><summary data-i18n="fq3">Puis-je demander des modifications ?</summary><p data-i18n="fa3">Oui. Les ajustements sont inclus afin que le résultat corresponde à votre activité.</p></details>
+    <details><summary data-i18n="fq4">Le site sera-t-il adapté au mobile ?</summary><p data-i18n="fa4">Oui. Chaque site est pensé pour fonctionner sur téléphone, tablette et ordinateur.</p></details>
+  </div>
+</section>
+
+<section id="quote" class="section quote-section">
+  <div class="quote-heading reveal"><span class="eyebrow" data-i18n="quote">Devis gratuit</span><h2 data-i18n="quoteTitle">Demandez votre devis gratuit.</h2><p data-i18n="quoteSub">Décrivez votre projet et recevez une estimation personnalisée sous 24h.</p></div>
+  <form id="quoteForm" class="quote-form reveal">
+    <fieldset><legend data-i18n="projectType">Type de projet *</legend><div class="project-options">
+      <label><input type="radio" name="projectType" value="Site complet" required><span data-i18n="o1">Site complet</span></label>
+      <label><input type="radio" name="projectType" value="Refonte"><span data-i18n="o2">Refonte de site</span></label>
+      <label><input type="radio" name="projectType" value="E-commerce"><span>E-commerce</span></label>
+      <label><input type="radio" name="projectType" value="Landing page"><span>Landing page</span></label>
+      <label><input type="radio" name="projectType" value="Portfolio"><span>Portfolio</span></label>
+      <label><input type="radio" name="projectType" value="Entreprise locale"><span data-i18n="o6">Entreprise locale</span></label>
+      <label><input type="radio" name="projectType" value="Autre"><span data-i18n="o7">Autre</span></label>
+    </div></fieldset>
+    <div class="two"><label><span data-i18n="name">Nom *</span><input name="name" required placeholder="Votre nom"></label><label><span data-i18n="phoneLabel">Téléphone *</span><input name="phone" required placeholder="+32 ..."></label></div>
+    <label><span>Email *</span><input name="email" type="email" required placeholder="votre@email.com"></label>
+    <label><span data-i18n="business">Entreprise / projet</span><input name="business" placeholder="Nom de votre entreprise"></label>
+    <label><span data-i18n="budget">Budget estimé</span><input name="budget" placeholder="€ Exemple : 1 000"></label>
+    <label><span data-i18n="describe">Décrivez votre projet *</span><textarea name="message" required placeholder="En quelques mots, décrivez votre projet..."></textarea></label>
+    <button class="primary submit" type="submit"><span data-i18n="send">Envoyer ma demande</span> ↗</button>
+    <p id="status"></p>
+  </form>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="footer-brand"><img src="assets/logo.png" alt="NG Visuals"><p data-i18n="footerText">Nous créons des sites web modernes, rapides et efficaces pour aider les entreprises à se démarquer en ligne.</p><small>© <span id="year"></span> NG Visuals.</small></div>
+  <div><h4 data-i18n="navigation">Navigation</h4><a href="#home" data-i18n="home">Accueil</a><a href="#services" data-i18n="services">Services</a><a href="#portfolio" data-i18n="portfolio">Portfolio</a><a href="#process" data-i18n="process">Processus</a><a href="#reviews" data-i18n="reviews">Avis</a><a href="#contact" data-i18n="contact">Contact</a></div>
+  <div><h4 data-i18n="services">Services</h4><a href="#services" data-i18n="s1">Sites web sur mesure</a><a href="#services" data-i18n="s2">Refonte de sites web</a><a href="#services" data-i18n="s3">Pages de vente</a><a href="#services" data-i18n="s4">Sites portfolio</a><a href="#services">SEO & Performance</a></div>
+  <div><h4 data-i18n="contact">Contact</h4><a href="tel:+32468193517">+32 468 19 35 17</a><a href="mailto:alexandar.ngoranov@gmail.com">alexandar.ngoranov@gmail.com</a><a href="https://wa.me/32468193517">WhatsApp</a><span>Belgium</span></div>
+  <div><h4 data-i18n="quote">Devis gratuit</h4><p data-i18n="footerQuote">Décrivez votre projet en quelques mots et recevez une estimation personnalisée sous 24h.</p><a class="primary" href="#quote" data-i18n="requestQuote">Demander un devis →</a></div>
+</footer>
+
+<button class="chat-button" id="chatButton" aria-label="Assistant">
+<svg viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2h9A3.5 3.5 0 0 1 20 5.5v7a3.5 3.5 0 0 1-3.5 3.5H11l-4.5 4v-4A3.5 3.5 0 0 1 3 12.5v-7z"/></svg>
+</button>
+<aside class="chat-panel" id="chatPanel">
+  <header><div><strong data-i18n="chatHello">Bonjour ! 👋</strong><span data-i18n="chatSub">Assistant NG Visuals · En ligne</span></div><button id="closeChat">×</button></header>
+  <div class="chat-body" id="messages"><div class="message bot" data-i18n="chatWelcome">Je suis votre assistant NG Visuals. Comment puis-je vous aider aujourd’hui ?</div></div>
+  <div class="quick">
+    <button data-q="Quel service est fait pour moi ?" data-i18n="q1">Quel service est fait pour moi ?</button>
+    <button data-q="Quels sont vos délais ?" data-i18n="q2">Quels sont vos délais ?</button>
+    <button data-q="Combien coûte un site web ?" data-i18n="q3">Combien coûte un site web ?</button>
+    <button data-q="Montre-moi des exemples de réalisations" data-i18n="q4">Voir des exemples de réalisations</button>
+  </div>
+  <form id="chatForm"><textarea id="chatInput" rows="1" placeholder="Posez-moi n'importe quelle question..."></textarea><button>➤</button></form>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
