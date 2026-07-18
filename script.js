@@ -56,9 +56,7 @@ async function ask(q){addMessage(q,'user');history.push({role:'user',content:q})
 try{const content=document.querySelector('main').innerText.slice(0,18000);const r=await fetch('/api/assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,history:history.slice(-10),language:lang,pageContent:content})});if(!r.ok)throw 0;const d=await r.json();typing.remove();addMessage(d.reply,'bot');history.push({role:'assistant',content:d.reply})}
 catch{typing.remove();const a=fallback(q);addMessage(a,'bot');history.push({role:'assistant',content:a})}}
 
-$('#quoteForm').onsubmit=async e=>{e.preventDefault();const f=e.currentTarget,status=$('#status'),data=Object.fromEntries(new FormData(f).entries());data.language=lang;status.textContent=lang==='fr'?'Envoi…':'Sending…';
-try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});if(!r.ok)throw 0;status.textContent=lang==='fr'?'Demande envoyée. Un email de confirmation vous a été envoyé.':'Request sent. A confirmation email has been sent.';f.reset()}
-catch{status.textContent=lang==='fr'?'Le service email n’est pas configuré. Votre application email va s’ouvrir.':'Email service is not configured. Your email app will open.';location.href='mailto:alexandar.ngoranov@gmail.com?subject='+encodeURIComponent('Projet site web')+'&body='+encodeURIComponent(JSON.stringify(data,null,2))}};
+
 
 document.getElementById('closeChat').addEventListener('click',function(event){
   event.preventDefault();
